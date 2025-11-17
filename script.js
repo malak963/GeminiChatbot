@@ -6,7 +6,7 @@ const fileInput = document.querySelector("#file-input");
 const fileUploadWrapper = promptForm.querySelector(".file-upload-wrapper");
 const themeToggle = document.querySelector("#theme-toggle-btn");
 
-const API_KEY="AIzaSyBUp5p4EKTv7sRYJkl8O4qsEMl1bnujgu8"
+const API_KEY="Put your api key here."
 console.log(`GET https://generativelanguage.googleapis.com/v1/models?key=${API_KEY}`);
 let userData = {message: "" , file:{}};
 let typingInterval , controller ;
